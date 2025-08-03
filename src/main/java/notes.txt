@@ -1,0 +1,15 @@
+A simple program to send notification to specific user by using WebSockets:
+*SpringBootWebSocketsApplication2Application.java
+* WebSocketConfig.java
+* NotificationController.java
+* PushNotificationAppController.java
+* Notification.java
+* NotificationService.java
+* NotificationServiceImpl.java
+Notes:
+* To user subscribe url:
+http://localhost:8080/SpringBootWebSocketsApplication2/pushNotificationApp/subscribePage
+* To notification url:
+http://localhost:8080/SpringBootWebSocketsApplication2/pushNotificationApp/pushNoticationPage?username=Harish
+* To notification url:
+http://localhost:8080/SpringBootWebSocketsApplication1/notification/sendNotification
